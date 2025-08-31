@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "podcasts_pages",
+  "info": {
+    "singularName": "podcasts-page",
+    "pluralName": "podcasts-pages",
+    "displayName": "Podcasts Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Page_Title": {
+      "type": "string"
+    },
+    "Hero_Section": {
+      "type": "component",
+      "component": "shared.inner-page-hero-section",
+      "repeatable": false
+    },
+    "Featured_Podcast_Title": {
+      "type": "string"
+    }
+  }
+}
